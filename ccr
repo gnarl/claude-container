@@ -19,6 +19,7 @@ if [[ $# -eq 0 ]]; then
     echo ""
     echo "Examples:"
     echo "  ccr build                        Build the container image"
+    echo "  ccr rebuild                      Rebuild the container image from scratch"
     echo "  ccr create my-project            Create container (binds cwd → /workspace)"
     echo "  ccr create my-project ~/path     Create container (binds path → /workspace)"
     echo "  ccr claude my-project            Start Claude in YOLO mode"
