@@ -1,6 +1,6 @@
 # Container Environment
 
-You are running inside an isolated Docker container (ubuntu:24.04). You have full root-equivalent access via passwordless sudo.
+You are running inside an isolated Docker container (ubuntu:26.04). You have full root-equivalent access via passwordless sudo.
 
 ## Directory Layout
 
@@ -12,7 +12,8 @@ You are running inside an isolated Docker container (ubuntu:24.04). You have ful
 | Tool | Version/Notes |
 |------|---------------|
 | git | System package |
-| python3 + uv | Use `uv` for Python package/project management |
+| uv | Use `uv` for Python package/project management |
+| go | Golang | 
 | just | Command runner |
 | build-essential | gcc, g++, make, etc. |
 | claude | Claude Code CLI |

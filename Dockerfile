@@ -1,4 +1,4 @@
-FROM ubuntu:24.04
+FROM ubuntu:26.04
 
 ENV DEBIAN_FRONTEND=noninteractive
 
@@ -36,6 +36,10 @@ WORKDIR /home/coder
 
 # ── Git safe directory for bind mounts ───────────────────────────
 RUN git config --global --add safe.directory /workspace
+
+# ── Keep Claude's auto memory (see autoMemoryDirectory) out of git ─
+RUN mkdir -p /home/coder/.config/git \
+    && echo '.claude/memory/' >> /home/coder/.config/git/ignore
 
 # ── uv (Python package manager) ─────────────────────────────────
 RUN curl -LsSf https://astral.sh/uv/install.sh | sh
