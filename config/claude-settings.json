@@ -3,5 +3,6 @@
   "permissions": {
     "allow": [
     ]
-  }
+  },
+  "preferredNotifChannel": "notifications_disabled"
 }

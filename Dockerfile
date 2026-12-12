@@ -50,7 +50,7 @@ ENV PATH="/home/coder/.local/bin:${PATH}"
 RUN curl -fsSL https://claude.ai/install.sh | bash
 
 # ── Config files ─────────────────────────────────────────────────
-RUN mkdir -p /home/coder/.claude
+RUN mkdir -p /home/coder/.claude/skills
 COPY --chown=coder:coder config/claude-settings.json /home/coder/.claude/settings.json
 COPY --chown=coder:coder config/CLAUDE.md /home/coder/.claude/CLAUDE.md
 
